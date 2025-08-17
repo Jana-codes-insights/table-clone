@@ -1,0 +1,13 @@
+/* @media (min-width:992px) {
+    .table-body{
+        overflow-y: hidden;      
+        overflow-x: auto;
+        width: 80%;
+        background-color: #fffb;
+        height: 80%;
+        border-radius: 8px;
+        margin-top: 13px;
+        border-top-left-radius: 10px;
+        
+    }
+} */

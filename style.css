@@ -1,0 +1,113 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+   background-image: url("background.jpg");
+   background-size: cover;
+   background-repeat: no-repeat;
+    background-position: center;
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    backdrop-filter: blur(7px);
+}
+.table{
+    height:90vh;
+    background-color:  #fff5;
+    width: 85vw;
+    border-radius: 10px;
+    padding-top: 10px;
+    margin-left: 100px;
+
+}
+.table-header{
+    height: 25px;
+    width: 80%;
+    background-color:  #fff4;
+    margin-top: 10px;
+}
+.heading{
+    padding-top: 10px;
+    padding-left: 10px;
+    font-size:25px ;
+}
+.table-body{
+    width: 80%;
+    background-color: #fffb;
+    height: 80%;
+    border-radius: 8px;
+    margin-top: 13px;
+    border-top-left-radius: 10px;
+    overflow-y: auto;      
+    overflow-x: auto;
+}
+table{
+    border-collapse: collapse;
+}
+thead th {
+    position: sticky;
+    left: 0%;
+    top: 0%;
+    background-color: #d7c8d5fe;
+    
+}
+th{
+    padding: 20px;
+    font-family: sans-serif; 
+}
+td img{
+    height: 36px;
+    width: 36px;
+    border-radius: 50%;
+}
+tbody td{
+    
+    padding:20px ;
+}
+
+.status-delivered{
+    background-color: #86e49d;
+    color: #006b21;
+     padding: 5px;    
+     border-radius: 25px;
+     padding-left: 12px;
+     padding-right: 12px;
+     font-size: 20px;
+}
+.tr2{
+    background-color: #cabed7d9;
+}
+.status-cancelled{
+    background-color: #d893a3;
+    color: #b30021;
+     padding: 5px;    
+     border-radius: 25px;
+     padding-left: 12px;
+     padding-right: 12px;
+     font-size: 20px;
+}
+
+.status-pending{
+    background-color: #ebc474;
+    color: #0da1d6;
+     padding: 5px;    
+     border-radius: 25px;
+     padding-left: 12px;
+     padding-right: 12px;
+     font-size: 20px;
+}
+.tr4{
+   
+    background-color: #cabed7d9;
+}
+.tr6{
+    
+    background-color: #cabed7d9;
+}
+.tr1 ,.tr3 ,.tr5{
+    background-color: #d0c6c6;
+}
